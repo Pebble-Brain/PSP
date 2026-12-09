@@ -154,6 +154,15 @@ MemAddr os_malloc (Heap* heap, size_t size) {
         case OS_MEM_FIRST:
             start = os_Memory_FirstFit(heap, size);
             break;
+        case OS_MEM_NEXT:
+            start = os_Memory_NextFit(heap, size);
+            break;
+        case OS_MEM_BEST:
+            start = os_Memory_BestFit(heap, size);
+            break;
+        case OS_MEM_WORST:
+            start = os_Memory_WorstFit(heap, size);
+            break;
         default:
             break;
     }
