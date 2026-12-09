@@ -94,7 +94,7 @@ MemAddr os_Memory_BestFit (Heap *heap, size_t size) {
         } 
         else {
             // If chunk end has been reached, reset size counter. If it is the smallest found, update accordingly.
-            if (chunkSize < smallestChunk && chunkSize > size) {
+            if (chunkSize < smallestChunk && chunkSize >= size) {
                 smallestChunk = chunkSize; 
                 smallestChunkAddr = candidate - chunkSize + 1;
                 if (chunkSize == size) return smallestChunkAddr; // Return early if exact match has been found
@@ -103,6 +103,9 @@ MemAddr os_Memory_BestFit (Heap *heap, size_t size) {
         }
         candidate++;
     }
+
+    // Check for free chunk at end of heap
+    if (chunkSize < smallestChunk && chunkSize >= size) return candidate - chunkSize;
 
     if (smallestChunkAddr == NULL) return 0; // If no free spaces were found and end has been reached, return 0
     return smallestChunkAddr;
@@ -130,7 +133,7 @@ MemAddr os_Memory_WorstFit (Heap *heap, size_t size) {
         } 
         else {
             // Record chunk if largest so far
-            if (chunkSize > largestChunk && chunkSize > size) {
+            if (chunkSize > largestChunk && chunkSize >= size) {
                 largestChunk = chunkSize; 
                 largestChunkAddr = candidate - chunkSize + 1;
                 if (chunkSize >= heap->sizePayload/2) return largestChunkAddr; // Return early if free chunk is at least half the heap size
@@ -139,6 +142,9 @@ MemAddr os_Memory_WorstFit (Heap *heap, size_t size) {
         }
         candidate++;
     }
+
+    // Check for free chunk at end of heap
+    if (chunkSize > largestChunk && chunkSize >= size) return candidate - chunkSize;
 
     if (largestChunkAddr == NULL) return 0; // If no free spaces were found and end has been reached, return 0
     return largestChunkAddr;

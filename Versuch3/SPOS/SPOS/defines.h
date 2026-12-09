@@ -30,7 +30,7 @@
 //----------------------------------------------------------------------------
 
 //! The current id of the exercise (this must be changed every two weeks).
-#define VERSUCH 4
+#define VERSUCH 3
 
 //----------------------------------------------------------------------------
 // System constants
