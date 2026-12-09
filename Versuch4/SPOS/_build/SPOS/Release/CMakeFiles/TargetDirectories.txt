@@ -1,0 +1,4 @@
+/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch3/SPOS/_build/SPOS/Release/CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir
+/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch3/SPOS/_build/SPOS/Release/CMakeFiles/SPOS_Release_image_KoUqyjc5.dir
+/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch3/SPOS/_build/SPOS/Release/CMakeFiles/edit_cache.dir
+/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch3/SPOS/_build/SPOS/Release/CMakeFiles/rebuild_cache.dir
