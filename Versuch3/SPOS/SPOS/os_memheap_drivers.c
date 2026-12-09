@@ -15,7 +15,7 @@ Heap intHeap__ = {
     .sizeMap = HEAP_MAP_SIZE,
     .sizePayload = HEAP_PAYLOAD_SIZE,
     .strategy = OS_MEM_FIRST,
-    .last = HEAPOFFSET + AVR_SRAM_START,
+    .last = HEAPOFFSET + AVR_SRAM_START + HEAP_MAP_SIZE,
     .name = "SRAMHeap"
 };
 
