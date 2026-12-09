@@ -118,6 +118,17 @@ uint16_t os_getChunkSize(const Heap *heap, MemAddr addr) {
     return end - start;
 }
 
+/*! \brief This function determines the value of the first nibble of a chunk.
+ *
+ *  \param heap	The heap to be used
+ *  \param addr	The address that points to some byte of the chunk
+ *  \returns The map entry that corresponds to the first byte of the chunk
+ */
+ProcessID getOwnerOfChunk(const Heap* heap, MemAddr addr) {
+    MemAddr first = os_getFirstByteOfChunk(heap, addr);
+    return os_getMapEntry(heap, first);
+}
+
 //!  Changes the memory management strategy.
 void os_setAllocationStrategy(Heap *heap, AllocStrategy allocStrat) {
     heap->strategy = allocStrat;
