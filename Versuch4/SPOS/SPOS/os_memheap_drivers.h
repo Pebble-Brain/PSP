@@ -40,6 +40,7 @@ typedef struct Heap {
     size_t sizeMap;
     size_t sizePayload;
     AllocStrategy strategy;
+    MemAddr last;
     char const* name;
 } Heap;
 

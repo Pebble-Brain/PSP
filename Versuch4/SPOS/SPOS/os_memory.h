@@ -46,6 +46,9 @@ uint16_t os_getChunkSize(const Heap *heap, MemAddr addr);
 //!  Get the address of the first byte of chunk.
 MemAddr os_getFirstByteOfChunk(const Heap *heap, MemAddr addr);
 
+//! This function determines the value of the first nibble of a chunk.
+ProcessID getOwnerOfChunk(const Heap* heap, MemAddr addr);
+
 //!  Changes the memory management strategy.
 void os_setAllocationStrategy(Heap *heap, AllocStrategy allocStrat);
 
