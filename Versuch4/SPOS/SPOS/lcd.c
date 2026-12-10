@@ -257,7 +257,7 @@ void lcd_writeWChar(uint16_t character) {
  *  \param character  The character to be written.
  */
 void lcd_writeChar(char character) {
-    ATOMIC { // Turn of interrupts
+    ATOMIC { // Turn off interrupts
 
         // For UTF-8 multibyte code point
         static uint32_t codePoint = 0;
