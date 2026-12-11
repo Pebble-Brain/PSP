@@ -19,11 +19,21 @@ Heap intHeap__ = {
     .name = "SRAMHeap"
 };
 
+Heap extHeap__ = {
+    .driver = &extSRAM__,
+    .startMap = EXT_HEAP_START,
+    .sizeMap = EXT_HEAP_MAP_SIZE,
+    .sizePayload = EXT_HEAP_PAYLOAD_SIZE,
+    .strategy = OS_MEM_FIRST,
+    .last = EXT_HEAP_START + EXT_HEAP_MAP_SIZE,
+    .name = "ExtSRAMHeap"
+};
+
 //! Number of heaps in the system
 static uint8_t numHeaps = NUM_HEAPS;
 
 //! Array of heap pointers for lookup by index
-static Heap* heaps[NUM_HEAPS] = {&intHeap__};
+static Heap* heaps[NUM_HEAPS] = {&intHeap__, &extHeap__};
 
 /*! \brief Clears the heap map of a specific heap.
  *

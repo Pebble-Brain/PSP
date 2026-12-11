@@ -49,15 +49,14 @@ uint8_t os_spi_send(uint8_t data)
     SPDR = data;
     while (!(SPSR & (1 << SPIF)))
       ;
-    PORTB |= (1 << 4);    
     CS_DESELECT
-    return SPDR;
   }
+  return SPDR;
 }
 
 /// @brief Performs a SPI read This method blocks until the exchange is completed.
 /// @return The byte received from the slave
 uint8_t os_spi_receive(void)
 {
-  return os_spi_send(0);
+  return os_spi_send(0xFF);
 }

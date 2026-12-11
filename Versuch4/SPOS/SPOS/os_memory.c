@@ -183,6 +183,39 @@ MemAddr os_malloc (Heap* heap, size_t size) {
     return start;
 }
 
+/// @brief This will move one Chunk to a new location. To provide this, the content of the old one is copied to the new location, and all Map Entries are set properly. Since this is a helper function for reallocation, it only works if the new Chunk is bigger than the old one.
+/// @param heap The heap where the Moving takes place
+/// @param oldChunk The first Address of the old Chunk that is to be moved
+/// @param oldSize The size of the old Chunk
+/// @param newChunk The first Address of the new Chunk
+/// @param newSize The size of the new Chunk
+void moveChunk (Heap* heap, MemAddr oldChunk, size_t oldSize, MemAddr newChunk, size_t newSize){
+    ProcessID processID = os_getMapEntry(heap, oldChunk);
+    size_t increase = newSize - oldSize;
+
+    for (size_t i = 0; i < oldSize; i++) {
+        MemValue curr = heap->driver->read(oldChunk + i);
+        heap->driver->write(newChunk + i, curr);
+        
+        setMapEntry(heap, oldChunk + i, 0); // Erase map entry for old chunk
+        setMapEntry(heap, newChunk + i, processID); // Set map entry for new chunk
+    }
+
+    for (size_t i = 0; i < increase; i++) { 
+        setMapEntry(heap, newChunk + i, processID); // Set remaining (payloadless) map entries for new chunk
+    }
+}
+
+/// @brief This is an efficient reallocation routine. It is used to resize an existing allocated chunk of memory. If possible, the position of the chunk remains the same. It is only searched for a completely new chunk if everything else does not fit For a more detailed description please use the exercise document.
+/// @param heap The heap on which the reallocation is performed
+/// @param addr One adress inside of the chunk that is supposed to be reallocated
+/// @param size The size the new chunk is supposed to have
+/// @return First adress (in use space) of the newly allocated chunk
+MemAddr os_realloc(Heap *heap, MemAddr addr, size_t size) {
+
+}
+
+
 /*! \brief Frees a chunk of allocated memory on the medium given by the driver. 
  * This function checks if the call has been made by someone with the right to do it 
  * (i.e. the process that owns the memory or the OS). This function is made 

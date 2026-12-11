@@ -9,7 +9,8 @@
 #ifndef _OS_MEM_DRIVERS_H
 #define _OS_MEM_DRIVERS_H
 
-#include <stdint.h>
+#include "defines.h"
+#include <inttypes.h>
 
 //! Type used instead of uint8_t* pointers to avoid direct dereferencing.
 typedef uint16_t MemAddr; 
@@ -33,9 +34,11 @@ typedef struct MemDriver {
     MemoryWriteHnd write;
 } MemDriver;
 
-//! Realises a pointer to the MemDriver intSRAM__.
+//! Pointers to intSRAM__ and extSRAM.
 extern MemDriver intSRAM__;
 #define intSRAM (&intSRAM__)
+extern MemDriver extSRAM__;
+#define extSRAM (&extSRAM__)
 
 //! Initialise all memory devices.
 void initMemoryDevices();

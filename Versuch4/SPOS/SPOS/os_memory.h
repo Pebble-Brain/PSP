@@ -16,6 +16,9 @@
 //! Function used to allocate private memory.
 MemAddr os_malloc(Heap *heap, size_t size);
 
+//! Function used to reallocate private memory.
+MemAddr os_realloc(Heap *heap, MemAddr addr, size_t size);
+
 //! Function used by processes to free their own allocated memory
 void os_free(Heap *heap, MemAddr addr);
 
@@ -48,6 +51,9 @@ MemAddr os_getFirstByteOfChunk(const Heap *heap, MemAddr addr);
 
 //! This function determines the value of the first nibble of a chunk.
 ProcessID getOwnerOfChunk(const Heap* heap, MemAddr addr);
+
+//! Moves chunk to new location by copying
+void moveChunk (Heap* heap, MemAddr oldChunk, size_t oldSize, MemAddr newChunk, size_t newSize);
 
 //!  Changes the memory management strategy.
 void os_setAllocationStrategy(Heap *heap, AllocStrategy allocStrat);

@@ -14,7 +14,7 @@
 #include <avr/pgmspace.h>
 
 //! Number of implemented heaps
-#define NUM_HEAPS 1
+#define NUM_HEAPS 2
 
 //! Total heap size, rounded down to keep the heap below the process stacks.
 #define HEAP_TOTAL_SIZE ((LOWEST_PROCESS_STACK_ADDRESS - (HEAPOFFSET + AVR_SRAM_START))-((LOWEST_PROCESS_STACK_ADDRESS - (HEAPOFFSET + AVR_SRAM_START)))%3)
@@ -24,6 +24,13 @@
 
 //! Payload area size (remaining 2/3 of total)
 #define HEAP_PAYLOAD_SIZE (HEAP_TOTAL_SIZE - HEAP_MAP_SIZE)
+
+//! External heap range uses an exclusive end address and is rounded to a multiple of 3.
+#define EXT_HEAP_START 0
+#define EXT_HEAP_END 65535
+#define EXT_HEAP_TOTAL_SIZE (EXT_HEAP_END - EXT_HEAP_START)
+#define EXT_HEAP_MAP_SIZE (EXT_HEAP_TOTAL_SIZE / 3)
+#define EXT_HEAP_PAYLOAD_SIZE (EXT_HEAP_TOTAL_SIZE - EXT_HEAP_MAP_SIZE)
 
 //! All available heap allocation strategies
 typedef enum AllocStrategy {
@@ -47,6 +54,10 @@ typedef struct Heap {
 //! Macro to get pointer to the intHeap__ instance
 Heap intHeap__;
 #define intHeap (&intHeap__)
+
+//! Macro to get pointer to the extHeap__ instance
+Heap extHeap__;
+#define extHeap (&extHeap__)
 
 //! This function clears the Heapmap of a specific heap.
 void os_initHeap (Heap *heap);
