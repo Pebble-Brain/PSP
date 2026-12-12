@@ -206,13 +206,92 @@ void moveChunk (Heap* heap, MemAddr oldChunk, size_t oldSize, MemAddr newChunk, 
     }
 }
 
+
+//performs as realloc should with ownershiptest beforehand
+
+MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, ProcessID current){
+	os_enterCriticalSection();
+	
+	//get needed info
+	MemAddr start = os_getFirstByteOfChunk(heap, addr);
+	size_t curSize = os_getChunkSize(heap, start);
+	MemAddr end = start + curSize;
+	size_t UseEnd = start + size;
+	
+	//ensure correct ownership
+	if(os_getMapEntry(heap, addr)!=current){
+		os_leaveCriticalSection();
+		os_errorPStr(PSTR("Processes tried changing unowned chunk"));
+		return -1;
+	}
+	
+	//case 1: shrink
+	if(curSize >= size){
+		for(size_t cur = size; cur <= curSize; cur++){
+			setMapEntry(heap, start+cur, 0); // Erase map entry for old chunk
+		}
+		os_leaveCriticalSection();
+		return start;
+	}
+	
+	//iterate over needed space to grow and check if its free and within bounds
+	uint8_t canGrow = 1;
+	for(int i = 1; i<= (size-curSize); i++){
+		if(end+i>=UseEnd || os_getMapEntry(heap, end+i)!=0){
+			canGrow = 0;
+			break;
+		}
+	}
+	
+	//case 2: grow in place
+	if(canGrow){
+		for(int i = 1; i<= (size-curSize); i++){
+			setMapEntry(heap,end+i,0xF);
+		}
+		os_leaveCriticalSection();
+		return start;
+	}
+	
+	//check for new chunk
+	MemAddr new = 0;
+	switch (os_getAllocationStrategy(heap)) {
+		case OS_MEM_FIRST:
+		new = os_Memory_FirstFit(heap, size);
+		break;
+		case OS_MEM_NEXT:
+		new = os_Memory_NextFit(heap, size);
+		break;
+		case OS_MEM_BEST:
+		new = os_Memory_BestFit(heap, size);
+		break;
+		case OS_MEM_WORST:
+		new = os_Memory_WorstFit(heap, size);
+		break;
+		default:
+		break;
+	}
+	
+	if (new == 0) {
+		os_leaveCriticalSection();
+		os_errorPStr(PSTR("error: no chunk available"));
+		return 0;
+	}
+	
+	//case 3: grow new chunk
+	moveChunk(heap, start, curSize, new, size);
+	os_leaveCriticalSection();
+	return new;
+	
+}
+
 /// @brief This is an efficient reallocation routine. It is used to resize an existing allocated chunk of memory. If possible, the position of the chunk remains the same. It is only searched for a completely new chunk if everything else does not fit For a more detailed description please use the exercise document.
 /// @param heap The heap on which the reallocation is performed
 /// @param addr One adress inside of the chunk that is supposed to be reallocated
 /// @param size The size the new chunk is supposed to have
 /// @return First adress (in use space) of the newly allocated chunk
 MemAddr os_realloc(Heap *heap, MemAddr addr, size_t size) {
-
+	ProcessID current = os_getCurrentProc();
+	return os_reallocOwnerRestricted(heap, addr, size, current);
 }
 
 
