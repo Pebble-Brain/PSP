@@ -229,7 +229,7 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 	
 	//case 1: shrink
 	if(curSize >= size){
-		for(size_t cur = size; cur <= curSize; cur++){
+		for(size_t cur = size; cur < curSize; cur++){
 			setMapEntry(heap, start+cur, 0); // Erase map entry for old chunk
 		}
 		os_leaveCriticalSection();
@@ -238,7 +238,7 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 	
 	//iterate over needed space to grow and check if its free and within bounds
 	uint8_t canGrow = 1;
-	for(int i = 1; i<= (size-curSize); i++){
+	for(int i = 0; i< (size-curSize); i++){
 		if(end+i>=UseEnd || os_getMapEntry(heap, end+i)!=0){
 			canGrow = 0;
 			break;
@@ -247,7 +247,7 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 	
 	//case 2: grow in place
 	if(canGrow){
-		for(int i = 1; i<= (size-curSize); i++){
+		for(int i = 0; i< (size-curSize); i++){
 			setMapEntry(heap,end+i,0xF);
 		}
 		os_leaveCriticalSection();
