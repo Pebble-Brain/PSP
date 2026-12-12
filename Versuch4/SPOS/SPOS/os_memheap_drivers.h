@@ -28,9 +28,9 @@
 //! External heap range uses an exclusive end address and is rounded to a multiple of 3.
 #define EXT_HEAP_START 0
 #define EXT_HEAP_END 65535
-#define EXT_HEAP_TOTAL_SIZE (EXT_HEAP_END - EXT_HEAP_START)
+#define EXT_HEAP_TOTAL_SIZE ((EXT_HEAP_END - EXT_HEAP_START)/3)*3
 #define EXT_HEAP_MAP_SIZE (EXT_HEAP_TOTAL_SIZE / 3)
-#define EXT_HEAP_PAYLOAD_SIZE (EXT_HEAP_TOTAL_SIZE - EXT_HEAP_MAP_SIZE)
+#define EXT_HEAP_PAYLOAD_SIZE 2*(EXT_HEAP_MAP_SIZE)
 
 //! All available heap allocation strategies
 typedef enum AllocStrategy {
