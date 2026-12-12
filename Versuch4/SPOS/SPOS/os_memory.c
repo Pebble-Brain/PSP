@@ -198,8 +198,10 @@ void moveChunk (Heap* heap, MemAddr oldChunk, size_t oldSize, MemAddr newChunk, 
         heap->driver->write(newChunk + i, curr);
         
         setMapEntry(heap, oldChunk + i, 0); // Erase map entry for old chunk
-        setMapEntry(heap, newChunk + i, processID); // Set map entry for new chunk
+        setMapEntry(heap, newChunk + i, 0xF); // Set map entry for new chunk
     }
+	
+	setMapEntry(heap, newChunk, processID);
 
     for (size_t i = 0; i < increase; i++) { 
         setMapEntry(heap, newChunk + i, processID); // Set remaining (payloadless) map entries for new chunk
