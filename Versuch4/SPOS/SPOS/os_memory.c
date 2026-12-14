@@ -183,7 +183,7 @@ MemAddr os_malloc (Heap* heap, size_t size) {
     return start;
 }
 
-/// @brief This will move one Chunk to a new location. To provide this, the content of the old one is copied to the new location, and all Map Entries are set properly. Since this is a helper function for reallocation, it only works if the new Chunk is bigger than the old one.
+/// @brief Moves a chunk and updates the heap map for its new, larger allocation.
 /// @param heap The heap where the Moving takes place
 /// @param oldChunk The first Address of the old Chunk that is to be moved
 /// @param oldSize The size of the old Chunk
@@ -191,70 +191,106 @@ MemAddr os_malloc (Heap* heap, size_t size) {
 /// @param newSize The size of the new Chunk
 void moveChunk (Heap* heap, MemAddr oldChunk, size_t oldSize, MemAddr newChunk, size_t newSize){
     ProcessID processID = os_getMapEntry(heap, oldChunk);
-    size_t increase = newSize - oldSize;
 
+    // Copy from front to back when the destination is lower; this avoids
+    // overwriting unread bytes. The reverse direction handles the opposite case.
+    if (newChunk < oldChunk) {
+        for (size_t i = 0; i < oldSize; i++) {
+            MemValue curr = heap->driver->read(oldChunk + i);
+            heap->driver->write(newChunk + i, curr);
+        }
+    } else {
+        for (size_t i = oldSize; i > 0; i--) {
+            MemValue curr = heap->driver->read(oldChunk + i - 1);
+            heap->driver->write(newChunk + i - 1, curr);
+        }
+    }
+
+    // Release every address occupied by the old allocation.
     for (size_t i = 0; i < oldSize; i++) {
-        MemValue curr = heap->driver->read(oldChunk + i);
-        heap->driver->write(newChunk + i, curr);
-        
-        setMapEntry(heap, oldChunk + i, 0); // Erase map entry for old chunk
-        setMapEntry(heap, newChunk + i, 0xF); // Set map entry for new chunk
+        setMapEntry(heap, oldChunk + i, 0);
     }
-	
-	setMapEntry(heap, newChunk, processID);
 
-    for (size_t i = 0; i < increase; i++) { 
-        setMapEntry(heap, newChunk + i, processID); // Set remaining (payloadless) map entries for new chunk
+    // Mark the new allocation and its continuation bytes in the heap map.
+    for (size_t i = 0; i < newSize; i++) {
+        setMapEntry(heap, newChunk + i, 0xF);
     }
+
+    setMapEntry(heap, newChunk, processID);
 }
 
 
-//performs as realloc should with ownershiptest beforehand
-
+/// @brief Performs as realloc should with ownershiptest beforehand
+/// @param heap Heap that the operation is to be performed on
+/// @param addr Any address within the allocated chunk
+/// @param size Requested new size of chunk
+/// @param current Process that wishes to modify chunk
+/// @return The starting address after reallocation, or 0 upon failure
 MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, ProcessID current){
 	os_enterCriticalSection();
 	
-	//get needed info
+	// Get needed info
 	MemAddr start = os_getFirstByteOfChunk(heap, addr);
-	size_t curSize = os_getChunkSize(heap, start);
-	MemAddr end = start + curSize;
-	size_t UseEnd = start + size;
+	size_t curSize = os_getChunkSize(heap, start); 
+    MemAddr end = start + curSize;
+
+    MemAddr payloadStart = os_getUseStart(heap);
+    MemAddr payloadEnd = payloadStart + os_getUseSize(heap);
 	
-	//ensure correct ownership
-	if(os_getMapEntry(heap, addr)!=current){
+	// Ensure correct ownership
+	if(os_getMapEntry(heap, start)!=current){
 		os_leaveCriticalSection();
 		os_errorPStr(PSTR("Processes tried changing unowned chunk"));
-		return -1;
-	}
+		return 0;
+    }
 	
-	//case 1: shrink
+	// Case 1: shrink
 	if(curSize >= size){
-		for(size_t cur = size; cur < curSize; cur++){
-			setMapEntry(heap, start+cur, 0); // Erase map entry for old chunk
+		for(size_t i = size; i < curSize; i++){
+			setMapEntry(heap, start+i, 0); // Erase map entry for old chunk
 		}
 		os_leaveCriticalSection();
 		return start;
 	}
 	
-	//iterate over needed space to grow and check if its free and within bounds
-	uint8_t canGrow = 1;
-	for(int i = 0; i< (size-curSize); i++){
-		if(end+i>=UseEnd || os_getMapEntry(heap, end+i)!=0){
-			canGrow = 0;
-			break;
-		}
-	}
+	// Iterate over needed space to grow and check if it is free and within bounds
+    size_t increase = size - curSize;
+    size_t forwardFree = 0;
+    MemAddr next = end;
+
+    while (next < payloadEnd && forwardFree < increase &&
+           os_getMapEntry(heap, next) == 0) {
+        forwardFree++;
+        next++;
+    }
 	
-	//case 2: grow in place
-	if(canGrow){
-		for(int i = 0; i< (size-curSize); i++){
+	// Case 2: grow in place
+	if(forwardFree == increase){
+		for(size_t i = 0; i < increase; i++){
 			setMapEntry(heap,end+i,0xF);
 		}
 		os_leaveCriticalSection();
 		return start;
 	}
 	
-	//check for new chunk
+    size_t backwardFree = 0;
+    MemAddr previous = start;
+    while (previous > payloadStart &&
+           os_getMapEntry(heap, previous - 1) == 0) {
+        previous--;
+        backwardFree++;
+    }
+
+    // Use the free prefix to move the chunk toward the heap start when the
+    // available prefix and suffix together can satisfy the requested size.
+    if (backwardFree + forwardFree >= increase) {
+        MemAddr newStart = start - backwardFree;
+        moveChunk(heap, start, curSize, newStart, size);
+        os_leaveCriticalSection();
+        return newStart;
+    }
+
+	// Check for a new chunk using the heap's configured allocation strategy
 	MemAddr new = 0;
 	switch (os_getAllocationStrategy(heap)) {
 		case OS_MEM_FIRST:
@@ -279,7 +315,7 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 		return 0;
 	}
 	
-	//case 3: grow new chunk
+	// Case 4: Move to the new chunk
 	moveChunk(heap, start, curSize, new, size);
 	os_leaveCriticalSection();
 	return new;
