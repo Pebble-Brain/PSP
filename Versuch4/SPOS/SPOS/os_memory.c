@@ -220,7 +220,8 @@ void moveChunk (Heap* heap, MemAddr oldChunk, size_t oldSize, MemAddr newChunk, 
 }
 
 
-/// @brief Performs as realloc should with ownershiptest beforehand
+/// @brief Performs as realloc should with ownershiptest beforehand.
+// 
 /// @param heap Heap that the operation is to be performed on
 /// @param addr Any address within the allocated chunk
 /// @param size Requested new size of chunk
@@ -273,16 +274,15 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 		return start;
 	}
 	
+    // If moving forward, the entire area should be moved forward as far as possible to defragment the memory.
     size_t backwardFree = 0;
     MemAddr previous = start;
-    while (previous > payloadStart &&
-           os_getMapEntry(heap, previous - 1) == 0) {
+    while (previous > payloadStart && os_getMapEntry(heap, previous - 1) == 0) {
         previous--;
         backwardFree++;
     }
 
-    // Use the free prefix to move the chunk toward the heap start when the
-    // available prefix and suffix together can satisfy the requested size.
+    // Case 3: move to a new block considering free space both forwards and backwards
     if (backwardFree + forwardFree >= increase) {
         MemAddr newStart = start - backwardFree;
         moveChunk(heap, start, curSize, newStart, size);
@@ -322,7 +322,14 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 	
 }
 
-/// @brief This is an efficient reallocation routine. It is used to resize an existing allocated chunk of memory. If possible, the position of the chunk remains the same. It is only searched for a completely new chunk if everything else does not fit For a more detailed description please use the exercise document.
+/// @brief Resizes a chunk owned by the current process.
+/// @details Shrinking keeps the chunk at its current address. When growing, free
+///          space immediately after the chunk is preferred. If that is
+///          insufficient, free space before and after the chunk is combined and
+///          the chunk is moved as far toward the beginning of the heap as
+///          possible. Only if adjacent free space is insufficient is a new
+///          location searched for using the heap's configured allocation
+///          strategy. If reallocation fails, the original chunk is unchanged.
 /// @param heap The heap on which the reallocation is performed
 /// @param addr One adress inside of the chunk that is supposed to be reallocated
 /// @param size The size the new chunk is supposed to have
