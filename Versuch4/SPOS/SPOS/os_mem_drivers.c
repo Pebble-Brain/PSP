@@ -35,11 +35,17 @@ static void writeSRAM_internal (MemAddr addr, MemValue value) {
  *  \return The byte value stored at the specified address
  */
 static MemValue readSRAM_external (MemAddr addr) {
-    os_spi_send(READ);
-    os_spi_send(0); 
-    os_spi_send((uint8_t) (addr >> 8));
-    os_spi_send((uint8_t) addr);
-    return (MemValue) os_spi_receive();
+    MemValue value;
+    ATOMIC {
+        CS_SELECT
+        os_spi_send(READ);
+        os_spi_send(0);
+        os_spi_send((uint8_t) (addr >> 8));
+        os_spi_send((uint8_t) addr);
+        value = os_spi_receive();
+        CS_DESELECT
+    }
+    return value;
 }
 
 /*! \brief Writes a single byte to the specified SRAM address.
@@ -48,11 +54,15 @@ static MemValue readSRAM_external (MemAddr addr) {
  *  \param value The byte value to write
  */
 static void writeSRAM_external (MemAddr addr, MemValue value) {
-    os_spi_send(WRITE);
-    os_spi_send(0); 
-    os_spi_send((uint8_t) (addr >> 8));
-    os_spi_send((uint8_t) addr);
-    os_spi_send(value);
+    ATOMIC {
+        CS_SELECT
+        os_spi_send(WRITE);
+        os_spi_send(0);
+        os_spi_send((uint8_t) (addr >> 8));
+        os_spi_send((uint8_t) addr);
+        os_spi_send(value);
+        CS_DESELECT
+    }
 }
 
 /*! \brief Memory driver instance for the internal SRAM.

@@ -15,7 +15,8 @@ void os_spi_init()
   // Set port B pins 4, 5, 7 as output (CS, MOSI and CLK respectively)
   DDRB |= 0b10110000;
   // Set MISO as input
-  DDRB &= ~(1 << 2);
+  DDRB &= ~(1 << 6);
+
   cbi(SPCR, DORD); // MSB first
   sbi(SPCR, MSTR); // Use SPI in master mode
   cbi(SPCR, CPOL); // High voltage level represents 1
@@ -45,11 +46,9 @@ uint8_t os_spi_send(uint8_t data)
 {
   ATOMIC
   {
-    CS_SELECT
     SPDR = data;
     while (!(SPSR & (1 << SPIF)))
       ;
-    CS_DESELECT
   }
   return SPDR;
 }
