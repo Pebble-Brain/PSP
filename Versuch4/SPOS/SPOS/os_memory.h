@@ -9,6 +9,10 @@
 #ifndef _OS_MEMORY_H
 #define _OS_MEMORY_H
 
+
+#define RELEASE 0
+#define ALLOC 1
+
 #include "os_mem_drivers.h"
 #include "os_memheap_drivers.h"
 #include "os_scheduler.h"
@@ -60,5 +64,8 @@ void os_setAllocationStrategy(Heap *heap, AllocStrategy allocStrat);
 
 //!  Returns the current memory management strategy.
 AllocStrategy os_getAllocationStrategy(const Heap *heap);
+
+//! Resets chunk information in all heaps for a given process ID
+void os_resetChunkInformation (ProcessID processID);
 
 #endif

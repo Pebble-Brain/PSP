@@ -170,6 +170,7 @@ ProcessID os_exec(Program *program, Priority priority) {
 	os_processes[freePID].state = OS_PS_READY;
 	os_processes[freePID].program= program;
 	os_processes[freePID].priority = priority;
+	os_resetChunkInformation(freePID);
 	os_resetProcessSchedulingInformation(freePID);
 	
 	// Find bottom of selected stack
@@ -335,7 +336,12 @@ bool os_kill(ProcessID pid) {
 
 	os_enterCriticalSection();
 	os_processes[pid].state = OS_PS_UNUSED;	// Clear process state
-	os_freeProcessMemory(intHeap, pid); // Clear heap
+	
+	// Clear heaps
+	uint8_t numHeaps = os_getHeapListLength();
+	for (uint8_t i = 0; i < numHeaps; i++) {
+		os_freeProcessMemory(os_lookupHeap(i), pid); 
+	}
 
     if (pid == os_getCurrentProc()) { // For self-terminating processes
         while (criticalSectionCount > 0) os_leaveCriticalSection(); // Unwind all critical sections

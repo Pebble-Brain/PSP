@@ -3,6 +3,8 @@
 #include "os_memory_strategies.h"
 #include "util.h"
 
+static void adjustChunkRange(Heap *heap, ProcessID processID, MemAddr start, MemAddr end, bool isAdded);
+
 
 //! Get the size of the heap-map.
 size_t os_getMapSize(const Heap *heap) {
@@ -179,6 +181,8 @@ MemAddr os_malloc (Heap* heap, size_t size) {
         setMapEntry(heap, index, 0xF); // Set continuation bytes
     }
 
+    adjustChunkRange(heap, pid, start, start+size, 1);
+
     os_leaveCriticalSection();
     return start;
 }
@@ -189,7 +193,7 @@ MemAddr os_malloc (Heap* heap, size_t size) {
 /// @param oldSize The size of the old Chunk
 /// @param newChunk The first Address of the new Chunk
 /// @param newSize The size of the new Chunk
-void moveChunk (Heap* heap, MemAddr oldChunk, size_t oldSize, MemAddr newChunk, size_t newSize){
+static void moveChunk (Heap* heap, MemAddr oldChunk, size_t oldSize, MemAddr newChunk, size_t newSize){
     ProcessID processID = os_getMapEntry(heap, oldChunk);
 
     // Copy from front to back when the destination is lower; this avoids
@@ -217,6 +221,10 @@ void moveChunk (Heap* heap, MemAddr oldChunk, size_t oldSize, MemAddr newChunk, 
     }
 
     setMapEntry(heap, newChunk, processID);
+
+    // Adjust chunk information
+    adjustChunkRange(heap, processID, oldChunk, oldChunk + oldSize, RELEASE);
+    adjustChunkRange(heap, processID, newChunk, newChunk + newSize, ALLOC);
 }
 
 
@@ -231,9 +239,9 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 	os_enterCriticalSection();
 	
 	// Get needed info
-	MemAddr start = os_getFirstByteOfChunk(heap, addr);
-	size_t curSize = os_getChunkSize(heap, start); 
-    MemAddr end = start + curSize;
+	MemAddr start = os_getFirstByteOfChunk(heap, addr); // Start of chunk
+    size_t curSize = os_getChunkSize(heap, start); // Size of chunk before reallocation
+    MemAddr end = start + curSize; // End of chunk
 
     MemAddr payloadStart = os_getUseStart(heap);
     MemAddr payloadEnd = payloadStart + os_getUseSize(heap);
@@ -250,6 +258,8 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 		for(size_t i = size; i < curSize; i++){
 			setMapEntry(heap, start+i, 0); // Erase map entry for old chunk
 		}
+        adjustChunkRange(heap, current, start, end, RELEASE);
+        adjustChunkRange(heap, current, start, start + size, ALLOC); 
 		os_leaveCriticalSection();
 		return start;
 	}
@@ -270,6 +280,7 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 		for(size_t i = 0; i < increase; i++){
 			setMapEntry(heap,end+i,0xF);
 		}
+        adjustChunkRange(heap, current, start, start + size, 1);
 		os_leaveCriticalSection();
 		return start;
 	}
@@ -367,6 +378,7 @@ void os_freeOwnerRestricted (Heap* heap, MemAddr addr, ProcessID owner) {
         setMapEntry(heap, index, 0); // Clear map bytes
     }
 
+    adjustChunkRange(heap, owner, start, end, 0);
     os_leaveCriticalSection();
 }
 
@@ -389,9 +401,8 @@ void os_freeProcessMemory (Heap* heap, ProcessID pid) {
     if (pid == 0 || pid >= MAX_NUMBER_OF_PROCESSES) return;
 
     os_enterCriticalSection();
-    MemAddr start = os_getUseStart(heap);
-    size_t size = os_getUseSize(heap);
-    MemAddr end = start + size;
+    MemAddr start = heap->processRanges[pid].start;
+    MemAddr end = heap->processRanges[pid].end;
 
     for(MemAddr candidate = start; candidate < end; candidate++) {
         if (os_getMapEntry(heap, candidate) == pid) { // Find matching PIDs in the map area
@@ -402,4 +413,56 @@ void os_freeProcessMemory (Heap* heap, ProcessID pid) {
     }
     
     os_leaveCriticalSection();
+}
+
+/// @brief Adjust chunk boundaries when chunks are added or removed
+/// @param start The lower address of the chunk
+/// @param end The higher address of the chunk
+/// @param process The owner of the chunk
+/// @param heap The heap whose chunk information is to be modified
+/// @param isAdded 0 indicates release, 1 indicates allocation
+static void adjustChunkRange (Heap* heap, ProcessID processID, MemAddr start, MemAddr end, bool isAdded) {
+    // Get range for current heap and process
+    ChunkRange *range = &heap->processRanges[processID];
+
+    // Case 1: allocating first chunk
+    if (isAdded && range->end == 0) {
+        range->end = end;
+        range->start = start;
+        return;
+    }
+
+    // Case 2: releasing last chunk
+    if (!isAdded && range->end == end && range->start == start) {
+        range->end = 0;
+        return;
+    }
+
+    // Cases 3 and 4: expanding boundaries when chunk is added
+    if (isAdded) {
+        if (start < range->start) {
+            range->start = start;
+        }
+        if (end > range->end) {
+            range->end = end;
+        }
+    } else { // When process is removed
+        if (start == range->start) {
+            range->start = end; // Conservative boundary
+        }
+        if (end == range->end) {
+            range->end = start;
+        }
+    }
+
+    return;
+}
+
+/// @brief Resets chunk information in all heaps for a given process ID
+/// @param processID The process for which chunk information is cleared
+void os_resetChunkInformation (ProcessID processID) {
+	uint8_t numHeaps = os_getHeapListLength();
+	for (uint8_t i = 0; i < numHeaps; i++) {
+		os_lookupHeap(i)->processRanges[processID].end = 0;
+	}
 }

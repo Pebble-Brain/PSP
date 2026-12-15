@@ -40,6 +40,11 @@ typedef enum AllocStrategy {
     OS_MEM_WORST,
 } AllocStrategy;
 
+typedef struct {
+    MemAddr start;
+    MemAddr end;  // 0 indicates no chunks allocated
+} ChunkRange;
+
 //! The structure of a heap driver which consists of a low level memory driver and heap specific information such as start, size etc...
 typedef struct Heap {
     MemDriver* driver;
@@ -49,6 +54,7 @@ typedef struct Heap {
     AllocStrategy strategy;
     MemAddr last;
     char const* name;
+    ChunkRange processRanges[MAX_NUMBER_OF_PROCESSES];
 } Heap;
 
 //! Macro to get pointer to the intHeap__ instance
