@@ -126,6 +126,7 @@ void os_init(void) {
 
     // Init memory
     initMemoryDevices();
+    os_initHeaps();
 
     // Check if heap allocation is possible
     if((uint16_t)&__heap_start > (HEAPOFFSET + AVR_SRAM_START)) {
