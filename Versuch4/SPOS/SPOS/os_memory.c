@@ -172,7 +172,7 @@ MemAddr os_malloc (Heap* heap, size_t size) {
     // Catch failure of allocation
     if (start == 0) {
         os_leaveCriticalSection();
-		// os_errorPStr(PSTR("error: no chunk available"));
+		os_errorPStr(PSTR("error: no chunk available"));
         return 0;
     }
 
@@ -322,7 +322,7 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 	
 	if (new == 0) {
 		os_leaveCriticalSection();
-		// os_errorPStr(PSTR("error: no chunk available"));
+		os_errorPStr(PSTR("error: no chunk available"));
 		return 0;
 	}
 	
