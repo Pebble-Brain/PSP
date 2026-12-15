@@ -12,6 +12,7 @@
 /// @brief Configures relevant I/O registers/pins and initializes the SPI module.
 void os_spi_init()
 {
+  CS_DESELECT
   // Set port B pins 4, 5, 7 as output (CS, MOSI and CLK respectively)
   DDRB |= 0b10110000;
   // Set MISO as input

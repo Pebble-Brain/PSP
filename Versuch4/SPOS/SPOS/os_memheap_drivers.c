@@ -16,7 +16,7 @@ Heap intHeap__ = {
     .sizePayload = HEAP_PAYLOAD_SIZE,
     .strategy = OS_MEM_FIRST,
     .last = HEAPOFFSET + AVR_SRAM_START + HEAP_MAP_SIZE,
-    .name = "SRAMHeap"
+    .name = "intHeap"
 };
 
 Heap extHeap__ = {
@@ -26,7 +26,7 @@ Heap extHeap__ = {
     .sizePayload = EXT_HEAP_PAYLOAD_SIZE,
     .strategy = OS_MEM_FIRST,
     .last = EXT_HEAP_START + EXT_HEAP_MAP_SIZE,
-    .name = "ExtSRAMHeap"
+    .name = "extHeap"
 };
 
 //! Number of heaps in the system
