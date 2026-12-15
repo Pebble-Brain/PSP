@@ -249,7 +249,7 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 	// Ensure correct ownership
 	if(os_getMapEntry(heap, start)!=current){
 		os_leaveCriticalSection();
-		os_errorPStr(PSTR("Processes tried changing unowned chunk"));
+		os_errorPStr(PSTR("Unowned chunk realloc"));
 		return 0;
     }
 	
@@ -370,7 +370,7 @@ void os_freeOwnerRestricted (Heap* heap, MemAddr addr, ProcessID owner) {
     // Verify that the chunk belongs to the process
     if(os_getMapEntry(heap, start) != owner) {
         os_leaveCriticalSection();
-		os_errorPStr(PSTR("Processes tried freeing unowned chunk"));
+		os_errorPStr(PSTR("Unowned chunk release"));
         return;
     }
 
