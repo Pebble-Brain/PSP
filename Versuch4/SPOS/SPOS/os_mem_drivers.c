@@ -3,6 +3,7 @@
 #include "os_scheduler.h"
 #include "os_spi.h"
 #include "util.h"
+#include <util/delay.h>
 #include <avr/interrupt.h>
 #include <avr/io.h>
 
@@ -56,6 +57,7 @@ static MemValue readSRAM_external (MemAddr addr) {
 static void writeSRAM_external (MemAddr addr, MemValue value) {
     ATOMIC {
         CS_SELECT
+		_delay_us(1);
         os_spi_send(WRITE);
         os_spi_send(0);
         os_spi_send((uint8_t) (addr >> 8));

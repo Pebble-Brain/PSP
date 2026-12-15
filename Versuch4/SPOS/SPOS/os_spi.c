@@ -12,32 +12,36 @@
 /// @brief Configures relevant I/O registers/pins and initializes the SPI module.
 void os_spi_init()
 {
-  CS_DESELECT
-  // Set port B pins 4, 5, 7 as output (CS, MOSI and CLK respectively)
-  DDRB |= 0b10110000;
-  // Set MISO as input
-  DDRB &= ~(1 << 6);
+	CS_DESELECT
+	// Set port B pins 4, 5, 7 as output (CS, MOSI and CLK respectively)
+	DDRB |= 0b10110000;
+	// Set MISO as input
+	DDRB &= ~(1 << 6);
+	PORTB |= (1<<6);
 
-  cbi(SPCR, DORD); // MSB first
-  sbi(SPCR, MSTR); // Use SPI in master mode
-  cbi(SPCR, CPOL); // High voltage level represents 1
-  cbi(SPCR, CPHA); // Value read on rising edge of CLK
-  cbi(SPCR, SPR1); // Fastest prescaler (fclk/2)
-  cbi(SPCR, SPR0);
+	//   cbi(SPCR, DORD); // MSB first
+	//   sbi(SPCR, MSTR); // Use SPI in master mode
+	//   cbi(SPCR, CPOL); // High voltage level represents 1
+	//   cbi(SPCR, CPHA); // Value read on rising edge of CLK
+	//   cbi(SPCR, SPR1); // Fastest prescaler (fclk/2)
+	//   cbi(SPCR, SPR0);
+	//
+	//   sbi(SPSR, SPI2X); // Enable double speed
+	//
+	//   sbi(SPCR, SPE); // Enable SPI
+	
+	SPCR = 0b01010000;
+	SPSR |= (1 << SPI2X);
 
-  sbi(SPSR, SPI2X); // Enable double speed
-
-  sbi(SPCR, SPE); // Enable SPI
-
-  // Configure SRAM to read and write byte sequences
-  CS_SELECT
-  SPDR = WRMR;
-  while (!(SPSR & (1 << SPIF)))
-    ;
-  SPDR = BYTE_MODE;
-  while (!(SPSR & (1 << SPIF)))
-    ;
-  CS_DESELECT
+	// Configure SRAM to read and write byte sequences
+	CS_SELECT
+	SPDR = WRMR;
+	while (!(SPSR & (1 << SPIF)))
+	;
+	SPDR = BYTE_MODE;
+	while (!(SPSR & (1 << SPIF)))
+	;
+	CS_DESELECT
 }
 
 /// @brief Performs a SPI send This method blocks until the data exchange is completed. Additionally, this method returns the byte which is received in exchange during the communication.
