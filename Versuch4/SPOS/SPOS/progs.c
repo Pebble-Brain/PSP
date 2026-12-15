@@ -23,9 +23,9 @@
 //! This flag defines if phase 2 of this test is executed
 #define PHASE_2 0
 //! This flag defines if phase 3 of this test is executed
-#define PHASE_3 1
+#define PHASE_3 0
 //! This flag defines if phase 4 of this test is executed
-#define PHASE_4 0
+#define PHASE_4 1
 //! Number of heap-drivers that are to be tested
 #define DRIVERS os_getHeapListLength()
 //! Test if all heaps are used. Should be 1 for V3 and 2 in V4

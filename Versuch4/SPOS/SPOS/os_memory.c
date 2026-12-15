@@ -181,7 +181,7 @@ MemAddr os_malloc (Heap* heap, size_t size) {
         setMapEntry(heap, index, 0xF); // Set continuation bytes
     }
 
-    adjustChunkRange(heap, pid, start, start+size, 1);
+    adjustChunkRange(heap, pid, start, start+size, ALLOC);
 
     os_leaveCriticalSection();
     return start;
@@ -280,7 +280,7 @@ MemAddr os_reallocOwnerRestricted(Heap *heap, MemAddr addr, size_t size, Process
 		for(size_t i = 0; i < increase; i++){
 			setMapEntry(heap,end+i,0xF);
 		}
-        adjustChunkRange(heap, current, start, start + size, 1);
+        adjustChunkRange(heap, current, start, start + size, ALLOC);
 		os_leaveCriticalSection();
 		return start;
 	}
@@ -378,7 +378,7 @@ void os_freeOwnerRestricted (Heap* heap, MemAddr addr, ProcessID owner) {
         setMapEntry(heap, index, 0); // Clear map bytes
     }
 
-    adjustChunkRange(heap, owner, start, end, 0);
+    adjustChunkRange(heap, owner, start, end, RELEASE);
     os_leaveCriticalSection();
 }
 
