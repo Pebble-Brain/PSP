@@ -193,7 +193,7 @@ MemAddr os_malloc (Heap* heap, size_t size) {
 /// @param oldSize The size of the old Chunk
 /// @param newChunk The first Address of the new Chunk
 /// @param newSize The size of the new Chunk
-static void moveChunk (Heap* heap, MemAddr oldChunk, size_t oldSize, MemAddr newChunk, size_t newSize){
+void moveChunk (Heap* heap, MemAddr oldChunk, size_t oldSize, MemAddr newChunk, size_t newSize){
     ProcessID processID = os_getMapEntry(heap, oldChunk);
 
     // Copy from front to back when the destination is lower; this avoids
