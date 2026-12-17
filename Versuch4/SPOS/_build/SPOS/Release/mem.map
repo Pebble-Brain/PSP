@@ -1,0 +1,1882 @@
+Archive member included to satisfy reference by file (symbol)
+
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o (__udivmodhi4)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o (__divmodhi4)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o (__udivmodsi4)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+                              /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o (exit)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o (__tablejump2__)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o (__do_copy_data)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o (__do_clear_bss)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o (__do_global_ctors)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o (__umulhisi3)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o (__muluhisi3)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o (__lshrdi3)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(rand.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o (rand)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strlcpy_P.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o (strlcpy_P)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fprintf_p.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o (fprintf_P)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fputc.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o (fputc)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(iob.o)
+                              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o (__iob)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(vfprintf_std.o)
+                              /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fprintf_p.o) (vfprintf)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strnlen_P.o)
+                              /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(vfprintf_std.o) (strnlen_P)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strnlen.o)
+                              /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(vfprintf_std.o) (strnlen)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(ultoa_invert.o)
+                              /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(vfprintf_std.o) (__ultoa_invert)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+                              /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(rand.o) (__divmodsi4)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+                              /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o) (__negsi2)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+                              /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(rand.o) (__mulohisi3)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+                              /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fprintf_p.o) (__prologue_saves__)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+                              /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fprintf_p.o) (__epilogue_restores__)
+
+Allocating common symbols
+Common symbol       size              file
+
+currentProc         0x1               CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+os_processes        0x38              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+charCtr             0x1               CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+schedulingInfo      0x11              CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+currentSS           0x1               CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+__iob               0x6               /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(iob.o)
+criticalSectionCount
+                    0x1               CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+ .bss           0x00000000        0x0 /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_enable
+                0x00000000        0xe CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_home
+                0x00000000       0x3a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_forward
+                0x00000000       0x4c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_back
+                0x00000000       0x66 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_move
+                0x00000000       0x4e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_command
+                0x00000000        0xc CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_writeWChar
+                0x00000000      0x384 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .jumptables.gcc.lcd_writeWChar
+                0x00000000       0x72 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_erase
+                0x00000000      0x38c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .jumptables.gcc.lcd_erase
+                0x00000000       0x72 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_writeHex
+                0x00000000       0xac CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_registerCustomChar
+                0x00000000       0xa8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_write32bitHex
+                0x00000000      0x12a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_writeVoltage
+                0x00000000      0x30c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ COMMON         0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .text.getOwnerOfChunk
+                0x00000000       0x1a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.os_taskManOpen
+                0x00000000        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.internalKill
+                0x00000000       0x18 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.setSS    0x00000000        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.setAS    0x00000000        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .text          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+ .data          0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+ .bss           0x00000000        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+ .text.os_systemTime_coarse
+                0x00000000       0x42 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+ .text.assertPstr
+                0x00000000       0x14 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc.div
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .text.libgcc.div
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(rand.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(rand.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strlcpy_P.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strlcpy_P.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strlcpy_P.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fprintf_p.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fprintf_p.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fprintf_p.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fputc.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fputc.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fputc.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(iob.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(iob.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(iob.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(vfprintf_std.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(vfprintf_std.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(vfprintf_std.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strnlen_P.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strnlen_P.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strnlen_P.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strnlen.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strnlen.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strnlen.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(ultoa_invert.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(ultoa_invert.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(ultoa_invert.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .text.libgcc.div
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+ .text.libgcc.mul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+ .text.libgcc.div
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+ .text.libgcc   0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x00000000         0x00010000         xr
+data             0x00800100         0x00001000         rw!x
+eeprom           0x00810000         0x00000800         rw!x
+fuse             0x00820000         0x00000003         rw!x
+lock             0x00830000         0x00000400         rw!x
+signature        0x00840000         0x00000400         rw!x
+user_signatures  0x00850000         0x00000400         rw!x
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+Address of section .data set to 0x800100
+LOAD /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+                0x00000001                        __MPLAB_BUILD = 0x1
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+LOAD CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+LOAD /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libm.a
+START GROUP
+LOAD /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a
+LOAD /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libm.a
+LOAD /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a
+LOAD /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/libatmega644.a
+END GROUP
+                0x00000000                        __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x00010000]                      __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x20000
+                [0x00800100]                      __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800060
+                [0x00001000]                      __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                [0x00000800]                      __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x00000003]                      __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x00000400                        __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x00000400                        __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x00000400                        __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x00000000     0x7134
+ *(.vectors)
+ .vectors       0x00000000       0x70 /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+                0x00000000                __vectors
+                0x00000000                __vector_default
+ *(.vectors)
+                0x00000070                        __progmem_start = .
+ *(.progmem)
+ *(.progmem.*)
+ .progmem.data.__c.2292
+                0x00000070        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .progmem.data.__c.2031
+                0x00000074       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .progmem.data.__c.2029
+                0x00000085        0xd CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .progmem.data.__c.2021
+                0x00000092       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .progmem.data.__c.2019
+                0x000000a3        0xb CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .progmem.data.__c.2017
+                0x000000ae        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .progmem.data.__c.2015
+                0x000000b2        0x5 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .progmem.data.__c.2013
+                0x000000b7        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .progmem.data.__c.2011
+                0x000000bb        0xa CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .progmem.data.__c.2009
+                0x000000c5        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .progmem.data.__c.2028
+                0x000000c9       0x16 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .progmem.data.__c.1985
+                0x000000df       0x16 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .progmem.data.__c.2203
+                0x000000f5        0xa CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .progmem.data.__c.2197
+                0x000000ff        0x9 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .progmem.data.__c.2147
+                0x00000108       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .progmem.data.__c.2275
+                0x00000119        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2273
+                0x00000121        0xb CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2295
+                0x0000012c        0x3 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2333
+                0x0000012f        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2335
+                0x00000137        0xf CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2310
+                0x00000146        0x5 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2417
+                0x0000014b        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2415
+                0x00000153       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2356
+                0x00000164        0xe CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2285
+                0x00000172        0xb CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2283
+                0x0000017d        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2350
+                0x00000185        0x5 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2465
+                0x0000018a       0x18 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2463
+                0x000001a2       0x18 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2461
+                0x000001ba       0x18 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2459
+                0x000001d2       0x18 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2457
+                0x000001ea       0x18 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2244
+                0x00000202        0xf CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2446
+                0x00000211        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2444
+                0x00000215        0x9 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2442
+                0x0000021e        0xa CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2430
+                0x00000228        0x5 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2572
+                0x0000022d       0x10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2570
+                0x0000023d       0x10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2568
+                0x0000024d       0x10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2566
+                0x0000025d       0x10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2636
+                0x0000026d        0x3 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2666
+                0x00000270        0xc CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2664
+                0x0000027c        0x3 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2662
+                0x0000027f        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2701
+                0x00000287        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2699
+                0x0000028b        0x9 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2682
+                0x00000294       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2554
+                0x000002a5       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2551
+                0x000002b6        0xe CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2548
+                0x000002c4       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2544
+                0x000002d5       0x10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2523
+                0x000002e5        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2521
+                0x000002eb        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2223
+                0x000002f1        0xf CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2177
+                0x00000300        0xf CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.mainLabels
+                0x0000030f       0xa1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+                0x0000030f                mainLabels
+ .progmem.data.spaces16
+                0x000003b0       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.failStr
+                0x000003c1        0x5 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.doneStr
+                0x000003c6        0x5 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .progmem.data.__c.2715
+                0x000003cb       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2710
+                0x000003dc       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2706
+                0x000003ed       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2697
+                0x000003fe        0x1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2695
+                0x000003ff        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2667
+                0x00000406        0x5 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2658
+                0x0000040b       0x1b CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2656
+                0x00000426        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2649
+                0x0000042d       0x1b CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2647
+                0x00000448        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2641
+                0x0000044f        0x5 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2639
+                0x00000454        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2637
+                0x0000045b        0x5 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2635
+                0x00000460        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2633
+                0x00000468        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2631
+                0x00000470        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2629
+                0x00000477        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2627
+                0x0000047e        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2619
+                0x00000485        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2610
+                0x0000048b       0x1b CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2608
+                0x000004a6        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2601
+                0x000004ad       0x1b CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2599
+                0x000004c8        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2593
+                0x000004cf       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2591
+                0x000004e0       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2588
+                0x000004f1        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2581
+                0x000004f7        0x5 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2576
+                0x000004fc        0x3 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2571
+                0x000004ff        0x3 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2569
+                0x00000502        0x3 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.spaces16.2568
+                0x00000505       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2546
+                0x00000516       0x19 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2544
+                0x0000052f        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2537
+                0x00000536       0x19 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2535
+                0x0000054f        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2518
+                0x00000556       0x15 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2516
+                0x0000056b        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2509
+                0x00000572       0x15 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2507
+                0x00000587        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2493
+                0x0000058e       0x19 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2491
+                0x000005a7        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2484
+                0x000005ae       0x19 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2482
+                0x000005c7        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2469
+                0x000005ce       0x12 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2467
+                0x000005e0        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2460
+                0x000005e7       0x12 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2458
+                0x000005f9        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2445
+                0x00000600       0x15 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2443
+                0x00000615        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2436
+                0x0000061c       0x15 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2434
+                0x00000631        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2399
+                0x00000638       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2397
+                0x00000649        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2390
+                0x00000650       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2388
+                0x00000661        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2355
+                0x00000668       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2353
+                0x00000679        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2346
+                0x00000680       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .progmem.data.__c.2344
+                0x00000691        0x7 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x00000698                        __progmem_end = .
+                0x00000001                        ASSERT (((__progmem_start == __progmem_end) || (__progmem_end <= 0x10000)), .progmem section exceeds 0x10000)
+                0x00000698                        . = ALIGN (0x2)
+                0x00000698                        __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x00000698        0x0 linker stubs
+ *(.trampolines*)
+                0x00000698                        __trampolines_end = .
+                0x00000698                        . = ALIGN (0x2)
+ *(.lowtext)
+ *(.lowtext*)
+                0x00000698                        __ctors_start = .
+ *(.ctors)
+ .ctors         0x00000698        0x2 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x0000069a                        __ctors_end = .
+                0x0000069a                        __dtors_start = .
+ *(.dtors)
+                0x0000069a                        __dtors_end = .
+ SORT_BY_NAME(*)(.ctors)
+ SORT_BY_NAME(*)(.dtors)
+ *(.init0)
+ .init0         0x0000069a        0x0 /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+                0x0000069a                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x0000069a        0xc /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+ *(.init2)
+ *(.init3)
+ .init3         0x000006a6       0x1e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+                0x000006a6                os_preInit
+ *(.init3)
+ *(.init4)
+ .init4         0x000006c4       0x16 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+                0x000006c4                __do_copy_data
+ .init4         0x000006da       0x10 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+                0x000006da                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ .init6         0x000006ea       0x16 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+                0x000006ea                __do_global_ctors
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x00000700        0x8 /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+ *(.init9)
+ *(.text)
+ .text          0x00000708        0x4 /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+                0x00000708                __vector_20
+                0x00000708                __vector_1
+                0x00000708                __vector_24
+                0x00000708                __vector_12
+                0x00000708                __bad_interrupt
+                0x00000708                __vector_6
+                0x00000708                __vector_3
+                0x00000708                __vector_23
+                0x00000708                __vector_25
+                0x00000708                __vector_11
+                0x00000708                __vector_13
+                0x00000708                __vector_17
+                0x00000708                __vector_19
+                0x00000708                __vector_7
+                0x00000708                __vector_27
+                0x00000708                __vector_5
+                0x00000708                __vector_4
+                0x00000708                __vector_2
+                0x00000708                __vector_21
+                0x00000708                __vector_15
+                0x00000708                __vector_8
+                0x00000708                __vector_26
+                0x00000708                __vector_14
+                0x00000708                __vector_10
+                0x00000708                __vector_16
+                0x00000708                __vector_22
+                0x0000070c                        . = ALIGN (0x2)
+ *(.text.*)
+ .text.lcd_sendStream
+                0x0000070c       0x5e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x0000070c                lcd_sendStream
+ .text.lcd_line1
+                0x0000076a        0xe CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x0000076a                lcd_line1
+ .text.lcd_line2
+                0x00000778       0x10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x00000778                lcd_line2
+ .text.lcd_goto
+                0x00000788       0x36 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x00000788                lcd_goto
+ .text.lcd_init
+                0x000007be      0x2ae CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x000007be                lcd_init
+ .text.lcd_writeWrapper
+                0x00000a6c      0x374 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .text.lcd_writeChar
+                0x00000de0      0x36c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x00000de0                lcd_writeChar
+ .text.lcd_clear
+                0x0000114c        0xc CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x0000114c                lcd_clear
+ .text.lcd_writeHexNibble
+                0x00001158      0x2fe CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x00001158                lcd_writeHexNibble
+ .text.lcd_writeHexByte
+                0x00001456       0x38 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x00001456                lcd_writeHexByte
+ .text.lcd_writeHexWord
+                0x0000148e       0x7c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x0000148e                lcd_writeHexWord
+ .text.lcd_writeDec
+                0x0000150a      0x1d6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x0000150a                lcd_writeDec
+ .text.lcd_writeString
+                0x000016e0      0x39e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x000016e0                lcd_writeString
+ .text.lcd_drawBar
+                0x00001a7e      0x3f2 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x00001a7e                lcd_drawBar
+ .text.lcd_writeProgString
+                0x00001e70      0x3a4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x00001e70                lcd_writeProgString
+ .text.lcd_writeErrorProgString
+                0x00002214       0x1e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x00002214                lcd_writeErrorProgString
+ .text.startup.main
+                0x00002232       0x1e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+                0x00002232                main
+ .text.os_checkResetSource
+                0x00002250       0x8a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+                0x00002250                os_checkResetSource
+ .text.os_init_timer
+                0x000022da       0x4e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+                0x000022da                os_init_timer
+ .text.os_errorPStr
+                0x00002328       0x4a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+                0x00002328                os_errorPStr
+ .text.os_init  0x00002372       0x60 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+                0x00002372                os_init
+ .text.os_getInput
+                0x000023d2       0x20 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+                0x000023d2                os_getInput
+ .text.os_initInput
+                0x000023f2        0xe CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+                0x000023f2                os_initInput
+ .text.os_waitForNoInput
+                0x00002400        0xa CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+                0x00002400                os_waitForNoInput
+ .text.os_waitForInput
+                0x0000240a        0xa CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+                0x0000240a                os_waitForInput
+ .text.initSRAM_internal
+                0x00002414        0x2 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .text.readSRAM_internal
+                0x00002416        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .text.writeSRAM_internal
+                0x0000241c        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .text.writeSRAM_external
+                0x00002422       0x40 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .text.readSRAM_external
+                0x00002462       0x36 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .text.initMemoryDevices
+                0x00002498       0x14 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+                0x00002498                initMemoryDevices
+ .text.os_initHeap
+                0x000024ac       0x3e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+                0x000024ac                os_initHeap
+ .text.os_initHeaps
+                0x000024ea       0x10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+                0x000024ea                os_initHeaps
+ .text.os_lookupHeap
+                0x000024fa       0x12 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+                0x000024fa                os_lookupHeap
+ .text.os_getHeapListLength
+                0x0000250c        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+                0x0000250c                os_getHeapListLength
+ .text.setMapEntry
+                0x00002510       0x6c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .text.os_getMapSize
+                0x0000257c        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x0000257c                os_getMapSize
+ .text.os_getUseSize
+                0x00002584        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x00002584                os_getUseSize
+ .text.os_getMapStart
+                0x0000258c        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x0000258c                os_getMapStart
+ .text.os_getUseStart
+                0x00002594       0x10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x00002594                os_getUseStart
+ .text.os_getMapEntry
+                0x000025a4       0x38 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x000025a4                os_getMapEntry
+ .text.os_getFirstByteOfChunk
+                0x000025dc       0x66 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x000025dc                os_getFirstByteOfChunk
+ .text.os_getChunkSize
+                0x00002642       0x76 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x00002642                os_getChunkSize
+ .text.os_setAllocationStrategy
+                0x000026b8        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x000026b8                os_setAllocationStrategy
+ .text.os_getAllocationStrategy
+                0x000026be        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x000026be                os_getAllocationStrategy
+ .text.os_malloc
+                0x000026c4      0x106 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x000026c4                os_malloc
+ .text.moveChunk
+                0x000027ca      0x174 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x000027ca                moveChunk
+ .text.os_reallocOwnerRestricted
+                0x0000293e      0x2ee CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x0000293e                os_reallocOwnerRestricted
+ .text.os_realloc
+                0x00002c2c       0x32 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x00002c2c                os_realloc
+ .text.os_freeOwnerRestricted
+                0x00002c5e       0xc2 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x00002c5e                os_freeOwnerRestricted
+ .text.os_free  0x00002d20       0x26 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x00002d20                os_free
+ .text.os_freeProcessMemory
+                0x00002d46       0x90 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x00002d46                os_freeProcessMemory
+ .text.os_resetChunkInformation
+                0x00002dd6       0x3c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                0x00002dd6                os_resetChunkInformation
+ .text.os_Memory_FirstFit
+                0x00002e12       0x84 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+                0x00002e12                os_Memory_FirstFit
+ .text.os_Memory_NextFit
+                0x00002e96       0xa4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+                0x00002e96                os_Memory_NextFit
+ .text.os_Memory_BestFit
+                0x00002f3a       0xb2 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+                0x00002f3a                os_Memory_BestFit
+ .text.os_Memory_WorstFit
+                0x00002fec       0xb4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+                0x00002fec                os_Memory_WorstFit
+ .text.os_isRunnable
+                0x000030a0       0x14 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+                0x000030a0                os_isRunnable
+ .text.idle     0x000030b4       0x14 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x000030b4                idle
+ .text.os_startScheduler
+                0x000030c8       0x5c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x000030c8                os_startScheduler
+ .text.os_getProcessSlot
+                0x00003124        0xe CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x00003124                os_getProcessSlot
+ .text.os_getCurrentProc
+                0x00003132        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x00003132                os_getCurrentProc
+ .text.os_setSchedulingStrategy
+                0x00003138        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x00003138                os_setSchedulingStrategy
+ .text.os_getSchedulingStrategy
+                0x00003140        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x00003140                os_getSchedulingStrategy
+ .text.os_enterCriticalSection
+                0x00003146       0x42 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x00003146                os_enterCriticalSection
+ .text.os_leaveCriticalSection
+                0x00003188       0x4a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x00003188                os_leaveCriticalSection
+ .text.os_getStackChecksum
+                0x000031d2       0x32 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x000031d2                os_getStackChecksum
+ .text.__vector_9
+                0x00003204      0x18c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x00003204                __vector_9
+ .text.os_exec  0x00003390       0xc8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x00003390                os_exec
+ .text.os_initScheduler
+                0x00003458       0x5c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x00003458                os_initScheduler
+ .text.os_kill  0x000034b4       0x66 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x000034b4                os_kill
+ .text.os_dispatcher
+                0x0000351a       0x22 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x0000351a                os_dispatcher
+ .text.os_resetSchedulingInformation
+                0x0000353c       0x5e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+                0x0000353c                os_resetSchedulingInformation
+ .text.os_resetProcessSchedulingInformation
+                0x0000359a       0x12 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+                0x0000359a                os_resetProcessSchedulingInformation
+ .text.os_Scheduler_Even
+                0x000035ac       0x3a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+                0x000035ac                os_Scheduler_Even
+ .text.os_Scheduler_Random
+                0x000035e6       0x68 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+                0x000035e6                os_Scheduler_Random
+ .text.os_Scheduler_RoundRobin
+                0x0000364e       0x58 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+                0x0000364e                os_Scheduler_RoundRobin
+ .text.os_Scheduler_InactiveAging
+                0x000036a6       0xbe CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+                0x000036a6                os_Scheduler_InactiveAging
+ .text.os_Scheduler_RunToCompletion
+                0x00003764       0x1a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+                0x00003764                os_Scheduler_RunToCompletion
+ .text.os_spi_init
+                0x0000377e       0x52 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+                0x0000377e                os_spi_init
+ .text.os_spi_send
+                0x000037d0       0x12 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+                0x000037d0                os_spi_send
+ .text.os_spi_receive
+                0x000037e2        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+                0x000037e2                os_spi_receive
+ .text.tm_null  0x000037e8        0x2 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_rootpage
+                0x000037ea      0x134 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.procMutator.constprop.0
+                0x0000391e       0xc6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_heap2
+                0x000039e4      0x1e8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_priority_changeL
+                0x00003bcc      0x170 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_frontpage
+                0x00003d3c      0x100 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_heap_chunks
+                0x00003e3c      0x1da CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_priority_changeH
+                0x00004016      0x17c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_heap_contents
+                0x00004192      0x1ce CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_scheduling
+                0x00004360      0x1ae CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_priority
+                0x0000450e       0xea CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_heap  0x000045f8      0x140 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_killProc
+                0x00004738       0xea CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_heap_strategy
+                0x00004822      0x1b8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_heap_strategy_set
+                0x000049da      0x1f0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_priority_set
+                0x00004bca      0x192 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_killProc_kill
+                0x00004d5c      0x14e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_scheduling_set
+                0x00004eaa      0x1dc CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_priority_show
+                0x00005086      0x14e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_heap_erase2
+                0x000051d4      0x318 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.tm_heap_erase
+                0x000054ec      0x120 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .text.os_taskManMain
+                0x0000560c      0x2aa CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+                0x0000560c                os_taskManMain
+ .text.os_askPermission
+                0x000058b6       0x12 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+                0x000058b6                os_askPermission
+ .text.stderrWrapper
+                0x000058c8       0x1a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .text.progs_getMapEntry
+                0x000058e2       0x48 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x000058e2                progs_getMapEntry
+ .text.progs_getChunkSize
+                0x0000592a       0x4a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x0000592a                progs_getChunkSize
+ .text.writePat
+                0x00005974       0x52 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x00005974                writePat
+ .text.checkChunkPat
+                0x000059c6       0x5a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x000059c6                checkChunkPat
+ .text.checkMemPat
+                0x00005a20       0x4c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x00005a20                checkMemPat
+ .text.massAlloc
+                0x00005a6c       0xda CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x00005a6c                massAlloc
+ .text.massFree
+                0x00005b46       0x50 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x00005b46                massFree
+ .text.foreignAlloc
+                0x00005b96       0x6e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x00005b96                foreignAlloc
+ .text.makeTest
+                0x00005c04      0x43a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x00005c04                makeTest
+ .text.test     0x0000603e       0x7c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x0000603e                test
+ .text.ok       0x000060ba       0x44 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x000060ba                ok
+ .text.fail     0x000060fe       0x48 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x000060fe                fail
+ .text.runTest  0x00006146      0x2d0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x00006146                runTest
+ .text.runTestI
+                0x00006416        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x00006416                runTestI
+ .text.runTestE
+                0x0000641e        0x8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x0000641e                runTestE
+ .text.awaitProcess
+                0x00006426       0x16 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x00006426                awaitProcess
+ .text.program  0x0000643c       0xc6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x0000643c                program
+ .text.startup.register_autostart_program
+                0x00006502       0x1a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x00006502                register_autostart_program
+ .text.__vector_18
+                0x0000651c       0x46 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+                0x0000651c                __vector_18
+ .text.os_systemTime_reset
+                0x00006562       0x12 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+                0x00006562                os_systemTime_reset
+ .text.os_systemTime_precise
+                0x00006574       0x7e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+                0x00006574                os_systemTime_precise
+ .text.delayMs  0x000065f2       0x7e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+                0x000065f2                delayMs
+ .text.libgcc.div
+                0x00006670       0x28 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+                0x00006670                __udivmodhi4
+ .text.libgcc.div
+                0x00006698       0x28 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+                0x00006698                __divmodhi4
+                0x00006698                _div
+ .text.libgcc.div
+                0x000066c0       0x44 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+                0x000066c0                __udivmodsi4
+ .text.libgcc   0x00006704        0xc /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+                0x00006704                __tablejump2__
+ .text.libgcc.mul
+                0x00006710       0x1e /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+                0x00006710                __umulhisi3
+ .text.libgcc.mul
+                0x0000672e       0x16 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+                0x0000672e                __muluhisi3
+ .text.libgcc.builtins
+                0x00006744       0x3a /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+                0x00006744                __ashrdi3
+                0x00006748                __lshrdi3
+ .text.avr-libc
+                0x0000677e       0xf0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(rand.o)
+                0x00006848                rand_r
+                0x0000684e                rand
+                0x00006858                srand
+ .text.avr-libc
+                0x0000686e       0x28 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strlcpy_P.o)
+                0x0000686e                strlcpy_P
+ .text.avr-libc
+                0x00006896       0x3a /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fprintf_p.o)
+                0x00006896                fprintf_P
+ .text.avr-libc
+                0x000068d0       0x60 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fputc.o)
+                0x000068d0                fputc
+ .text.avr-libc
+                0x00006930      0x3b0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(vfprintf_std.o)
+                0x00006930                vfprintf
+ .text.avr-libc
+                0x00006ce0       0x16 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strnlen_P.o)
+                0x00006ce0                strnlen_P
+ .text.avr-libc
+                0x00006cf6       0x16 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(strnlen.o)
+                0x00006cf6                strnlen
+ .text.avr-libc
+                0x00006d0c       0xbc /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(ultoa_invert.o)
+                0x00006d0c                __ultoa_invert
+ .text.libgcc.div
+                0x00006dc8       0x2e /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+                0x00006dc8                __divmodsi4
+ .text.libgcc.div
+                0x00006df6       0x10 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+                0x00006df6                __negsi2
+ .text.libgcc.mul
+                0x00006e06       0x10 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+                0x00006e06                __mulshisi3
+                0x00006e0c                __mulohisi3
+ .text.libgcc.prologue
+                0x00006e16       0x38 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+                0x00006e16                __prologue_saves__
+ .text.libgcc.prologue
+                0x00006e4e       0x36 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+                0x00006e4e                __epilogue_restores__
+                0x00006e84                        . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x00006e84        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+                0x00006e84                exit
+                0x00006e84                _exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x00006e84        0x4 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ *(.fini0)
+ *(.gnu.linkonce.t*)
+ *(.hightext)
+ *(.hightext*)
+ *(.progmemx)
+ *(.progmemx.*)
+                0x00006e88                        . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ .jumptables.gcc.lcd_writeWrapper
+                0x00006e88       0x72 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .jumptables.gcc.lcd_writeChar
+                0x00006efa       0x72 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .jumptables.gcc.lcd_writeHexNibble
+                0x00006f6c       0x72 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .jumptables.gcc.lcd_writeString
+                0x00006fde       0x72 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .jumptables.gcc.lcd_drawBar
+                0x00007050       0x72 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .jumptables.gcc.lcd_writeProgString
+                0x000070c2       0x72 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x00007134                        _etext = .
+
+.data           0x00800100       0xa8 load address 0x00007134
+                0x00800100                        PROVIDE (__data_start = .)
+ *(.data)
+ .data          0x00800100        0x4 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(rand.o)
+ *(.data*)
+ .data.lcdout   0x00800104        0x2 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x00800104                lcdout
+ .data.__compound_literal.0
+                0x00800106        0xe CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .data.extSRAM__
+                0x00800114        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+                0x00800114                extSRAM__
+ .data.intSRAM__
+                0x0080011a        0x6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+                0x0080011a                intSRAM__
+ .data.extHeap__
+                0x00800120       0x2d CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+                0x00800120                extHeap__
+ .data.intHeap__
+                0x0080014d       0x2d CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+                0x0080014d                intHeap__
+ .data.node.2685
+                0x0080017a        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .data.__compound_literal.0
+                0x0080017e        0xe CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ *(.rodata*)
+ .rodata.heaps  0x0080018c        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+ .rodata.str1.1
+                0x00800190       0x18 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+                                 0x10 (size before relaxing)
+ .rodata.tm_heap.str1.1
+                0x008001a8        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+                                  0x8 (size before relaxing)
+ *(.gnu.linkonce.r*)
+                0x008001a8                        . = ALIGN (0x2)
+                0x008001a8                        _edata = .
+                0x008001a8                        PROVIDE (__data_end = .)
+
+.bss            0x008001a8       0x68
+                0x008001a8                        PROVIDE (__bss_start = .)
+ *(.bss)
+ *(.bss*)
+ .bss.codePoint.2209
+                0x008001a8        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .bss.expectedBytes.2210
+                0x008001ac        0x1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .bss.autostart_head
+                0x008001ad        0x2 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+                0x008001ad                autostart_head
+ .bss.tm_open   0x008001af        0x1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .bss.errflag   0x008001b0        0x1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .bss.addrE     0x008001b1        0x2 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x008001b1                addrE
+ .bss.addrI     0x008001b3        0x2 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x008001b3                addrI
+ .bss.failE     0x008001b5        0x1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x008001b5                failE
+ .bss.failI     0x008001b6        0x1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x008001b6                failI
+ .bss.errorE    0x008001b7        0x1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x008001b7                errorE
+ .bss.errorI    0x008001b8        0x1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                0x008001b8                errorI
+ .bss.os_systemTime_overflows
+                0x008001b9        0x4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+ *(.gnu.linkonce.b*)
+ *(COMMON)
+ COMMON         0x008001bd        0x1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                0x008001bd                charCtr
+ COMMON         0x008001be       0x3b CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                0x008001be                currentProc
+                0x008001bf                os_processes
+                0x008001f7                currentSS
+                0x008001f8                criticalSectionCount
+ COMMON         0x008001f9       0x11 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+                0x008001f9                schedulingInfo
+ COMMON         0x0080020a        0x6 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(iob.o)
+                0x0080020a                __iob
+                0x00800210                        PROVIDE (__bss_end = .)
+                0x00007134                        __data_load_start = LOADADDR (.data)
+                0x000071dc                        __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x00800210        0x1
+                [!provide]                        PROVIDE (__noinit_start = .)
+ *(.noinit .noinit.* .gnu.linkonce.n.*)
+ .noinit        0x00800210        0x1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+                0x00800210                savedMCUSR
+                [!provide]                        PROVIDE (__noinit_end = .)
+                0x00800211                        _end = .
+                0x00800211                        PROVIDE (__heap_start = .)
+                0x00000000                        __flmap_init_label = DEFINED (__flmap_noinit_start)?__flmap_noinit_start:0x0
+                0x00000000                        __flmap = DEFINED (__flmap)?__flmap:0x0
+
+.eeprom         0x00810000        0x0
+ *(.eeprom*)
+                0x00810000                        __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x26
+ *(.comment)
+ .comment       0x00000000       0x26 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(rand.o)
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fprintf_p.o)
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(fputc.o)
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(iob.o)
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a(vfprintf_std.o)
+                                 0x27 (size before relaxing)
+
+.note.gnu.avr.deviceinfo
+                0x00000000       0x3c
+ .note.gnu.avr.deviceinfo
+                0x00000000       0x3c /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes .gnu.build.attributes.*)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x820
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0xf8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .debug_aranges
+                0x000000f8       0x20 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+ .debug_aranges
+                0x00000118       0x40 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .debug_aranges
+                0x00000158       0x38 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+ .debug_aranges
+                0x00000190       0x48 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .debug_aranges
+                0x000001d8       0x38 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+ .debug_aranges
+                0x00000210       0xb0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .debug_aranges
+                0x000002c0       0x38 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+ .debug_aranges
+                0x000002f8       0x20 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+ .debug_aranges
+                0x00000318       0x88 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .debug_aranges
+                0x000003a0       0x50 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+ .debug_aranges
+                0x000003f0       0x30 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+ .debug_aranges
+                0x00000420       0xe8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .debug_aranges
+                0x00000508       0x20 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+ .debug_aranges
+                0x00000528       0xb0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .debug_aranges
+                0x000005d8       0x48 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+ .debug_aranges
+                0x00000620       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .debug_aranges
+                0x00000640       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .debug_aranges
+                0x00000660       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .debug_aranges
+                0x00000680       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .debug_aranges
+                0x000006a0       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .debug_aranges
+                0x000006c0       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .debug_aranges
+                0x000006e0       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .debug_aranges
+                0x00000700       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .debug_aranges
+                0x00000720       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .debug_aranges
+                0x00000740       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .debug_aranges
+                0x00000760       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .debug_aranges
+                0x00000780       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .debug_aranges
+                0x000007a0       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .debug_aranges
+                0x000007c0       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .debug_aranges
+                0x000007e0       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .debug_aranges
+                0x00000800       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000    0x11745
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x672 /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+ .debug_info    0x00000672     0x318a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .debug_info    0x000037fc      0x261 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+ .debug_info    0x00003a5d      0x929 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .debug_info    0x00004386       0xea CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+ .debug_info    0x00004470      0x4c1 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .debug_info    0x00004931      0x3eb CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+ .debug_info    0x00004d1c     0x1c3a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .debug_info    0x00006956      0x734 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+ .debug_info    0x0000708a      0x214 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+ .debug_info    0x0000729e      0xd43 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .debug_info    0x00007fe1      0x63e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+ .debug_info    0x0000861f      0x187 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+ .debug_info    0x000087a6     0x5086 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .debug_info    0x0000d82c      0x4fc CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+ .debug_info    0x0000dd28     0x3489 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .debug_info    0x000111b1      0x334 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+ .debug_info    0x000114e5       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .debug_info    0x0001150b       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .debug_info    0x00011531       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .debug_info    0x00011557       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .debug_info    0x0001157d       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .debug_info    0x000115a3       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .debug_info    0x000115c9       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .debug_info    0x000115ef       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .debug_info    0x00011615       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .debug_info    0x0001163b       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .debug_info    0x00011661       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .debug_info    0x00011687       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .debug_info    0x000116ad       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .debug_info    0x000116d3       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .debug_info    0x000116f9       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .debug_info    0x0001171f       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+
+.debug_abbrev   0x00000000     0x336d
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x619 /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+ .debug_abbrev  0x00000619      0x52c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .debug_abbrev  0x00000b45      0x152 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+ .debug_abbrev  0x00000c97      0x299 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .debug_abbrev  0x00000f30       0x98 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+ .debug_abbrev  0x00000fc8      0x23e CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .debug_abbrev  0x00001206      0x1fb CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+ .debug_abbrev  0x00001401      0x4cb CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .debug_abbrev  0x000018cc      0x199 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+ .debug_abbrev  0x00001a65      0x117 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+ .debug_abbrev  0x00001b7c      0x470 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .debug_abbrev  0x00001fec      0x281 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+ .debug_abbrev  0x0000226d      0x139 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+ .debug_abbrev  0x000023a6      0x4f5 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .debug_abbrev  0x0000289b      0x199 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+ .debug_abbrev  0x00002a34      0x5b3 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .debug_abbrev  0x00002fe7      0x246 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+ .debug_abbrev  0x0000322d       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .debug_abbrev  0x00003241       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .debug_abbrev  0x00003255       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .debug_abbrev  0x00003269       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .debug_abbrev  0x0000327d       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .debug_abbrev  0x00003291       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .debug_abbrev  0x000032a5       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .debug_abbrev  0x000032b9       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .debug_abbrev  0x000032cd       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .debug_abbrev  0x000032e1       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .debug_abbrev  0x000032f5       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .debug_abbrev  0x00003309       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .debug_abbrev  0x0000331d       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .debug_abbrev  0x00003331       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .debug_abbrev  0x00003345       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .debug_abbrev  0x00003359       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+
+.debug_line     0x00000000    0x111c7
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000      0x140 /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+ .debug_line    0x00000140     0x4e97 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .debug_line    0x00004fd7      0x168 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+ .debug_line    0x0000513f      0x605 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .debug_line    0x00005744      0x212 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+ .debug_line    0x00005956      0x39f CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .debug_line    0x00005cf5      0x2bb CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+ .debug_line    0x00005fb0     0x18c6 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .debug_line    0x00007876      0x758 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+ .debug_line    0x00007fce      0x153 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+ .debug_line    0x00008121      0xd17 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .debug_line    0x00008e38      0x799 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+ .debug_line    0x000095d1      0x2fb CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+ .debug_line    0x000098cc     0x3b21 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .debug_line    0x0000d3ed      0x1f4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+ .debug_line    0x0000d5e1     0x2d84 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .debug_line    0x00010365      0x378 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+ .debug_line    0x000106dd       0xca /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .debug_line    0x000107a7       0xc4 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+ .debug_line    0x0001086b      0x11e /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .debug_line    0x00010989       0x5e /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .debug_line    0x000109e7       0x76 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .debug_line    0x00010a5d       0x94 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .debug_line    0x00010af1       0x82 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .debug_line    0x00010b73       0x8e /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+ .debug_line    0x00010c01       0xac /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .debug_line    0x00010cad       0x8e /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+ .debug_line    0x00010d3b      0x100 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+ .debug_line    0x00010e3b       0xca /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+ .debug_line    0x00010f05       0x5e /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+ .debug_line    0x00010f63       0x76 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+ .debug_line    0x00010fd9       0xfa /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+ .debug_line    0x000110d3       0xf4 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+
+.debug_frame    0x00000000     0x16ec
+ *(.debug_frame)
+ .debug_frame   0x00000000      0x40c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .debug_frame   0x0000040c       0x24 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+ .debug_frame   0x00000430       0x80 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .debug_frame   0x000004b0       0x54 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+ .debug_frame   0x00000504       0x98 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .debug_frame   0x0000059c       0x68 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+ .debug_frame   0x00000604      0x344 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .debug_frame   0x00000948      0x14c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+ .debug_frame   0x00000a94       0x24 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+ .debug_frame   0x00000ab8      0x148 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .debug_frame   0x00000c00       0xe8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+ .debug_frame   0x00000ce8       0x44 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+ .debug_frame   0x00000d2c      0x59c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .debug_frame   0x000012c8       0x24 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+ .debug_frame   0x000012ec      0x32c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .debug_frame   0x00001618       0xd4 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+
+.debug_str      0x00000000     0x22a1
+ *(.debug_str)
+ .debug_str     0x00000000      0x231 /Users/tom/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega644/avr5/crtatmega644.o
+ .debug_str     0x00000231     0x2070 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+                                0x56b (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+                                0x2c5 (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+                                0x4ed (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+                                0x261 (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+                                0x399 (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+                                0x3c0 (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+                                0x706 (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+                                0x494 (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+                                0x32a (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+                                0x78a (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+                                0x545 (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+                                0x279 (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+                                0xdb0 (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+                                0x63c (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+                                0x781 (size before relaxing)
+ .debug_str     0x000022a1        0x0 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+                                0x327 (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodhi4.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ctors.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_muluhisi3.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_ashrdi3.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_divmodsi4.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_negsi2.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_mulshisi3.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_prologue.o)
+                                 0x8e (size before relaxing)
+ .debug_str     0x000022a1        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_epilogue.o)
+                                 0x8e (size before relaxing)
+
+.debug_loc      0x00000000     0xfb5d
+ *(.debug_loc)
+ .debug_loc     0x00000000     0x4573 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .debug_loc     0x00004573       0xf3 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .debug_loc     0x00004666      0x204 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .debug_loc     0x0000486a      0x11a CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+ .debug_loc     0x00004984     0x262d CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .debug_loc     0x00006fb1      0x978 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+ .debug_loc     0x00007929       0x2c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+ .debug_loc     0x00007955      0x53b CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .debug_loc     0x00007e90      0x55f CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+ .debug_loc     0x000083ef       0x78 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+ .debug_loc     0x00008467     0x5516 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .debug_loc     0x0000d97d       0x42 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+ .debug_loc     0x0000d9bf     0x1f02 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .debug_loc     0x0000f8c1      0x29c CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x00000000     0x2120
+ *(.debug_ranges)
+ .debug_ranges  0x00000000      0xd88 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/lcd.c.o
+ .debug_ranges  0x00000d88       0x10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/main.c.o
+ .debug_ranges  0x00000d98       0x48 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_core.c.o
+ .debug_ranges  0x00000de0       0x28 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_input.c.o
+ .debug_ranges  0x00000e08       0x38 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_mem_drivers.c.o
+ .debug_ranges  0x00000e40       0x40 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memheap_drivers.c.o
+ .debug_ranges  0x00000e80      0x260 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory.c.o
+ .debug_ranges  0x000010e0       0x28 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_memory_strategies.c.o
+ .debug_ranges  0x00001108       0x10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_process.c.o
+ .debug_ranges  0x00001118       0xa8 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduler.c.o
+ .debug_ranges  0x000011c0       0x70 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_scheduling_strategies.c.o
+ .debug_ranges  0x00001230       0x20 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_spi.c.o
+ .debug_ranges  0x00001250      0xb10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_taskman.c.o
+ .debug_ranges  0x00001d60       0x10 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/os_user_privileges.c.o
+ .debug_ranges  0x00001d70      0x378 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/progs.c.o
+ .debug_ranges  0x000020e8       0x38 CMakeFiles/SPOS_Release_Release_avr_gcc_compile.dir/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/SPOS/util.c.o
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+OUTPUT(/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/out/SPOS/Release.elf elf32-avr)
+LOAD linker stubs

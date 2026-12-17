@@ -1,0 +1,38 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                "${workspaceFolder}/SPOS",
+                "${default}",
+                "${env:HOME}/.mchp_packs/Microchip/ATmega_DFP/3.6.299/include",
+                "/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/avr/include"
+            ],
+            "defines": [],
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "macos-clang-arm64",
+            "compilerPath": "/opt/homebrew/bin/avr-gcc",
+            "compilerArgs": [
+                "-mmcu=atmega644"
+            ]
+        },
+        {
+            "name": "avr-gcc",
+            "includePath": [
+                "${workspaceFolder}/SPOS",
+                "${env:HOME}/.mchp_packs/Microchip/ATmega_DFP/3.6.299/include",
+                "/opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/avr/include"
+            ],
+            "defines": [],
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "${default}",
+            "compilerPath": "/opt/homebrew/bin/avr-gcc",
+            "compilerArgs": [
+                "-mmcu=atmega644"
+            ]
+        }
+    ],
+    "version": 4
+}

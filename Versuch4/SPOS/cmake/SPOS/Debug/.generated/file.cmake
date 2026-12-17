@@ -27,6 +27,7 @@ set(SPOS_Debug_Debug_avr_gcc_FILE_TYPE_compile
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../SPOS/os_process.c"
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../SPOS/os_scheduler.c"
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../SPOS/os_scheduling_strategies.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/../../../SPOS/os_spi.c"
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../SPOS/os_taskman.c"
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../SPOS/os_user_privileges.c"
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../SPOS/progs.c"

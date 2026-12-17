@@ -86,23 +86,23 @@ endif()
 
 
 # Main target for this project
-add_executable(SPOS_Release_image_KoUqyjc5 ${SPOS_Release_library_list})
+add_executable(SPOS_Release_image_lcPV1cqg ${SPOS_Release_library_list})
 
-set_target_properties(SPOS_Release_image_KoUqyjc5 PROPERTIES
+set_target_properties(SPOS_Release_image_lcPV1cqg PROPERTIES
     OUTPUT_NAME "Release"
     SUFFIX ".elf"
     ADDITIONAL_CLEAN_FILES "${output_extensions}"
     RUNTIME_OUTPUT_DIRECTORY "${SPOS_Release_output_dir}")
-target_link_libraries(SPOS_Release_image_KoUqyjc5 PRIVATE ${SPOS_Release_Release_avr_gcc_FILE_TYPE_link})
+target_link_libraries(SPOS_Release_image_lcPV1cqg PRIVATE ${SPOS_Release_Release_avr_gcc_FILE_TYPE_link})
 # Add the link options from the rule file.
-SPOS_Release_link_rule( SPOS_Release_image_KoUqyjc5)
+SPOS_Release_link_rule( SPOS_Release_image_lcPV1cqg)
 
 
 #Add objcopy steps
-SPOS_Release_objcopy_ihex_rule(SPOS_Release_image_KoUqyjc5)
-SPOS_Release_objcopy_eep_rule(SPOS_Release_image_KoUqyjc5)
-SPOS_Release_objcopy_lss_rule(SPOS_Release_image_KoUqyjc5)
-SPOS_Release_objcopy_srec_rule(SPOS_Release_image_KoUqyjc5)
-SPOS_Release_objcopy_sig_rule(SPOS_Release_image_KoUqyjc5)
-SPOS_Release_objcopy_memusage_rule(SPOS_Release_image_KoUqyjc5)
+SPOS_Release_objcopy_ihex_rule(SPOS_Release_image_lcPV1cqg)
+SPOS_Release_objcopy_eep_rule(SPOS_Release_image_lcPV1cqg)
+SPOS_Release_objcopy_lss_rule(SPOS_Release_image_lcPV1cqg)
+SPOS_Release_objcopy_srec_rule(SPOS_Release_image_lcPV1cqg)
+SPOS_Release_objcopy_sig_rule(SPOS_Release_image_lcPV1cqg)
+SPOS_Release_objcopy_memusage_rule(SPOS_Release_image_lcPV1cqg)
 

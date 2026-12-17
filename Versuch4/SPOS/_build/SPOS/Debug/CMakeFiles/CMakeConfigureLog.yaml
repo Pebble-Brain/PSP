@@ -75,7 +75,7 @@ events:
       - "CMakeLists.txt:13 (project)"
     message: |
       The target system is: Generic -  - 
-      The host system is: Darwin - 27.2.0 - arm64
+      The host system is: Darwin - 27.3.0 - arm64
   -
     kind: "find-v1"
     backtrace:
@@ -202,7 +202,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is GNU, found in:
-        /Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch3/SPOS/_build/SPOS/Debug/CMakeFiles/4.4.3/CompilerIdC/a.out
+        /Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/_build/SPOS/Debug/CMakeFiles/4.4.3/CompilerIdC/a.out
       
   -
     kind: "find-v1"
@@ -1155,7 +1155,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is GNU, found in:
-        /Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch3/SPOS/_build/SPOS/Debug/CMakeFiles/4.4.3/CompilerIdCXX/a.out
+        /Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/_build/SPOS/Debug/CMakeFiles/4.4.3/CompilerIdCXX/a.out
       
   -
     kind: "find-v1"

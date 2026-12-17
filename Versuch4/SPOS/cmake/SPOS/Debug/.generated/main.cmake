@@ -86,23 +86,23 @@ endif()
 
 
 # Main target for this project
-add_executable(SPOS_Debug_image_C_CkJUMm ${SPOS_Debug_library_list})
+add_executable(SPOS_Debug_image_4ZSI75Dn ${SPOS_Debug_library_list})
 
-set_target_properties(SPOS_Debug_image_C_CkJUMm PROPERTIES
+set_target_properties(SPOS_Debug_image_4ZSI75Dn PROPERTIES
     OUTPUT_NAME "Debug"
     SUFFIX ".elf"
     ADDITIONAL_CLEAN_FILES "${output_extensions}"
     RUNTIME_OUTPUT_DIRECTORY "${SPOS_Debug_output_dir}")
-target_link_libraries(SPOS_Debug_image_C_CkJUMm PRIVATE ${SPOS_Debug_Debug_avr_gcc_FILE_TYPE_link})
+target_link_libraries(SPOS_Debug_image_4ZSI75Dn PRIVATE ${SPOS_Debug_Debug_avr_gcc_FILE_TYPE_link})
 # Add the link options from the rule file.
-SPOS_Debug_link_rule( SPOS_Debug_image_C_CkJUMm)
+SPOS_Debug_link_rule( SPOS_Debug_image_4ZSI75Dn)
 
 
 #Add objcopy steps
-SPOS_Debug_objcopy_ihex_rule(SPOS_Debug_image_C_CkJUMm)
-SPOS_Debug_objcopy_eep_rule(SPOS_Debug_image_C_CkJUMm)
-SPOS_Debug_objcopy_lss_rule(SPOS_Debug_image_C_CkJUMm)
-SPOS_Debug_objcopy_srec_rule(SPOS_Debug_image_C_CkJUMm)
-SPOS_Debug_objcopy_sig_rule(SPOS_Debug_image_C_CkJUMm)
-SPOS_Debug_objcopy_memusage_rule(SPOS_Debug_image_C_CkJUMm)
+SPOS_Debug_objcopy_ihex_rule(SPOS_Debug_image_4ZSI75Dn)
+SPOS_Debug_objcopy_eep_rule(SPOS_Debug_image_4ZSI75Dn)
+SPOS_Debug_objcopy_lss_rule(SPOS_Debug_image_4ZSI75Dn)
+SPOS_Debug_objcopy_srec_rule(SPOS_Debug_image_4ZSI75Dn)
+SPOS_Debug_objcopy_sig_rule(SPOS_Debug_image_4ZSI75Dn)
+SPOS_Debug_objcopy_memusage_rule(SPOS_Debug_image_4ZSI75Dn)
 

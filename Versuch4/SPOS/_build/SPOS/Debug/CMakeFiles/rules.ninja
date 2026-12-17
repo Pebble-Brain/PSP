@@ -24,7 +24,7 @@ rule C_COMPILER__SPOS_Debug_Debug_avr_gcc_compile_unscanned_
 #############################################
 # Rule for linking C executable.
 
-rule C_EXECUTABLE_LINKER__SPOS_Debug_image_C_CkJUMm_
+rule C_EXECUTABLE_LINKER__SPOS_Debug_image_4ZSI75Dn_
   command = $PRE_LINK && /opt/homebrew/bin/avr-gcc $FLAGS $LINK_FLAGS $in -o $TARGET_FILE $LINK_PATH $LINK_LIBRARIES && $POST_BUILD
   description = Linking C executable $TARGET_FILE
   restat = $RESTAT
@@ -42,7 +42,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = /Users/tom/.mplab/app-finder/apps/cmake/v4.4.3/cmake-4.4.3-macos-universal/CMake.app/Contents/bin/cmake --regenerate-during-build -S/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch3/SPOS/cmake/SPOS/Debug -B/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch3/SPOS/_build/SPOS/Debug
+  command = /Users/tom/.mplab/app-finder/apps/cmake/v4.4.3/cmake-4.4.3-macos-universal/CMake.app/Contents/bin/cmake --regenerate-during-build -S/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/cmake/SPOS/Debug -B/Users/tom/Library/CloudStorage/OneDrive-QueenslandUniversityofTechnology/systemprogrammierung/git/PSP/Versuch4/SPOS/_build/SPOS/Debug
   description = Re-running CMake...
   generator = 1
 
